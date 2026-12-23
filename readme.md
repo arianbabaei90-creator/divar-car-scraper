@@ -25,8 +25,9 @@ To solve this, I implemented a **Hybrid Extraction Pipeline**:
 1. Clone the repository.
 2. Install requirements: `pip install -r requirements.txt`
 3. Set up your `.env` file (Database credentials, API keys).
-4. Run the scraper: `python scraper.py`
-5. Generate reports: `python report.py`
+4. Run the scraper: `python script.py`
+5. Generate reports: `python pandas.ipynb`
+6. simple rport: `python web.py`
 
 ## 📝 Notes
 - The scraper includes a rate-limiting mechanism to respect Divar's servers and avoid IP bans.
